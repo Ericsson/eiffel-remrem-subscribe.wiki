@@ -77,13 +77,13 @@ Besides the assertions in the source code, RabbitMQ Management Plugin also gives
 Performance Test Results
 -------------
 
-| concurrent consumers  |  message rate | result  |
-|---|---|:---:|
-| 10  | 100  | pass  |
-| 10  | 500  | pass  |
-| 100  | 10  | pass   |
-| 100  | 100  | pass  |
-| 100  | 500  | fail (153/500)  |
+| concurrent consumers  |  message rate | result  | throughput (k msgs/sec)  |
+|---|---|---|---|
+| 10  | 100  | pass  | 1  |
+| 10  | 500  | pass  | 5  |
+| 100  | 10  | pass   | 1  |
+| 100  | 100  | pass  | 10  |
+| 100  | 500  | fail (153/500)  | 50  |
 
 Note that cpu is in high usage in the case 100 X 500 for both the tomcat server and the one running the tests. Also network might become the bottleneck too. See the following snapshot: 
 
