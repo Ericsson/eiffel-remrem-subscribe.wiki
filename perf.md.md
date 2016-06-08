@@ -71,6 +71,9 @@ The number of concurrent consumers is configured by TestNG annotation:
 @Test(threadPoolSize = 500, invocationCount = 500) public void testMethod()
 ```
 
+Besides the assertions in the source code, RabbitMQ Management Plugin also gives us an idea how fast the messages are taken by the consumers.
+
+[<img src="images/consumers.png" width="60" height="60" />](images/consumers.png)
 Performance Test Results
 -------------
 
@@ -82,4 +85,6 @@ Performance Test Results
 | 100  | 100  | pass  |
 | 100  | 500  | fail (153/500)  |
 
-Note that cpu is in high usage
+Note that cpu is in high usage in the case 100 X 500 for both the tomcat server and the one running the tests. Also network might become the bottleneck too. See the following snapshot: 
+
+[<img src="images/network.png" width="60" height="60" />](images/network.png)
