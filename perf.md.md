@@ -73,7 +73,7 @@ The number of concurrent consumers is configured by TestNG annotation:
 
 Besides the assertions in the source code, RabbitMQ Management Plugin also gives us an idea how fast the messages are taken by the consumers.
 
-[<img src="images/consumers.png" width="360" height="100" />](images/consumers.png)
+[<img src="images/consumers.png" />](images/consumers.png)
 Performance Test Results
 -------------
 
