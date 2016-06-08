@@ -87,4 +87,4 @@ Performance Test Results
 
 Note that cpu is in high usage in the case 100 X 500 for both the tomcat server and the one running the tests. Also network might become the bottleneck too. See the following snapshot: 
 
-[<img src="images/network.png" width="60" height="60" />](images/network.png)
+[<img src="images/network.png"/>](images/network.png)
