@@ -22,6 +22,8 @@ CentOS Linux release 7.2.1511 (Core)
 
 Tomcat Config
 -------------
+The subscribe.war and publish.war are deployed in the same Tomcat instance.
+
 apache-tomcat-7.0.69/conf/server.xml
 ```bash
 <Connector port="8080" maxThreads="1500" protocol="org.apache.coyote.http11.Http11NioProtocol"
@@ -76,6 +78,8 @@ Performance Test Results
 |---|---|:---:|
 | 10  | 100  | pass  |
 | 10  | 500  | pass  |
-| 100  | 100  | pass   |
-| 100  | 500  | pass   |
+| 100  | 10  | pass   |
+| 100  | 100  | pass  |
+| 100  | 500  | fail (153/500)  |
 
+Note that cpu is in high usage
